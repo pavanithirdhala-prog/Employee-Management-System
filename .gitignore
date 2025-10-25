@@ -1,0 +1,12 @@
+# Ignore Visual Studio build files
+.vs/
+bin/
+obj/
+packages/
+*.user
+*.suo
+*.log
+*.tmp
+*.cache
+*.dbmdl
+*.nupkg
